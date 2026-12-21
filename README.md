@@ -24,7 +24,27 @@
 
 # 
 
-# &#x20;   g++ main.cpp gasymov.cpp volkov.cpp -o app
+# ```bash
 
-# &#x20;   ./app.exe
+# g++ main.cpp gasymov.cpp volkov.cpp -o app
+
+# ./app
+
+# ```
+
+# 
+
+# Для Visual Studio:
+
+# 
+
+# ```cmd
+
+# cl /EHsc /utf-8 main.cpp gasymov.cpp volkov.cpp /Fe:app.exe
+
+# chcp 65001
+
+# app.exe
+
+# ```
 
