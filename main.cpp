@@ -12,25 +12,25 @@ int main() {
 
     do {
         cout << "--- Вариант 2: программа рассчёта ---\n";
-        cout << "1. Площадь\n";
-        cout << "2. Периметр\n";
-        cout << "3. Диагональ\n";
+        cout << "3. Площадь\n";
+        cout << "4. Периметр\n";
+        cout << "5. Диагональ\n";
         cout << "0. Выход\n";
         cout << "Выберите пункт: ";
         cin >> choice;
 
         switch (choice) {
-        case 1:
+        case 3:
             cout << "Введите сторону a: ";
             cin >> a;
             cout << "Площадь = " << squareArea(a) << "\n";
             break;
-        case 2:
+        case 4:
             cout << "Введите сторону a: ";
             cin >> a;
             cout << "Периметр = " << squarePerimeter(a) << "\n";
             break;
-        case 3:
+        case 5:
             cout << "Введите сторону a: ";
             cin >> a;
             cout << "Диагональ = " << squareDiagonal(a) << "\n";
